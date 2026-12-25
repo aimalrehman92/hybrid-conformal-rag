@@ -1,0 +1,11 @@
+/local/
+**/upload/
+**/Hybrid_RAG_0*_v1/
+*.zip
+*.gz
+*.jsonl
+.env*
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+.venv/
